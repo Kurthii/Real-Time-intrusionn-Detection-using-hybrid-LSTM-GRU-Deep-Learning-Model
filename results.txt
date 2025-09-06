@@ -1,0 +1,102 @@
+
+===== Validation Results =====
+                         precision    recall  f1-score   support
+
+       BACKDOOR_MALWARE       0.00      0.00      0.00       191
+                 BENIGN       0.77      0.90      0.83     62860
+       BROWSERHIJACKING       1.00      0.08      0.14       336
+       COMMANDINJECTION       0.00      0.00      0.00       302
+ DDOS-ACK_FRAGMENTATION       1.00      0.99      0.99     16338
+        DDOS-HTTP_FLOOD       0.93      0.63      0.75      1641
+        DDOS-ICMP_FLOOD       1.00      1.00      1.00    411863
+DDOS-ICMP_FRAGMENTATION       1.00      0.98      0.99     25894
+      DDOS-PSHACK_FLOOD       1.00      1.00      1.00    234458
+       DDOS-RSTFINFLOOD       1.00      1.00      1.00    231643
+         DDOS-SLOWLORIS       0.60      0.90      0.72      1341
+DDOS-SYNONYMOUSIP_FLOOD       0.46      0.77      0.57    205841
+         DDOS-SYN_FLOOD       0.53      0.38      0.44    232437
+         DDOS-TCP_FLOOD       0.69      0.85      0.76    257488
+         DDOS-UDP_FLOOD       0.72      0.95      0.82    309665
+ DDOS-UDP_FRAGMENTATION       0.99      0.99      0.99     16396
+   DICTIONARYBRUTEFORCE       0.91      0.19      0.32       751
+           DNS_SPOOFING       0.73      0.58      0.64     10270
+         DOS-HTTP_FLOOD       0.85      0.95      0.90      4086
+          DOS-SYN_FLOOD       0.68      0.22      0.33    116115
+          DOS-TCP_FLOOD       0.59      0.36      0.45    152876
+          DOS-UDP_FLOOD       0.83      0.41      0.55    190019
+     MIRAI-GREETH_FLOOD       0.99      0.99      0.99     56729
+      MIRAI-GREIP_FLOOD       0.99      0.99      0.99     42996
+         MIRAI-UDPPLAIN       0.99      1.00      0.99     50990
+       MITM-ARPSPOOFING       0.77      0.70      0.73     17621
+    RECON-HOSTDISCOVERY       0.65      0.66      0.66      7738
+           RECON-OSSCAN       0.44      0.06      0.11      5602
+        RECON-PINGSWEEP       0.00      0.00      0.00       129
+         RECON-PORTSCAN       0.52      0.27      0.35      4710
+           SQLINJECTION       0.00      0.00      0.00       307
+       UPLOADING_ATTACK       0.00      0.00      0.00        74
+      VULNERABILITYSCAN       0.59      0.62      0.60     21350
+                    XSS       0.00      0.00      0.00       224
+
+               accuracy                           0.78   2691281
+              macro avg       0.65      0.57      0.58   2691281
+           weighted avg       0.79      0.78      0.77   2691281
+
+Confusion Matrix:
+[[    0    92     0 ...     0    55     0]
+ [    0 56778     0 ...     0  4711     0]
+ [    0   150    26 ...     0    76     0]
+ ...
+ [    0    37     0 ...     0    23     0]
+ [    0  6145     0 ...     0 13300     0]
+ [    0   106     0 ...     0    68     0]]
+
+===== Test Results =====
+                         precision    recall  f1-score   support
+
+       BACKDOOR_MALWARE       0.00      0.00      0.00       192
+                 BENIGN       0.76      0.90      0.83     62860
+       BROWSERHIJACKING       0.96      0.07      0.13       336
+       COMMANDINJECTION       0.00      0.00      0.00       302
+ DDOS-ACK_FRAGMENTATION       1.00      0.99      0.99     16338
+        DDOS-HTTP_FLOOD       0.92      0.63      0.75      1641
+        DDOS-ICMP_FLOOD       1.00      1.00      1.00    411863
+DDOS-ICMP_FRAGMENTATION       1.00      0.98      0.99     25893
+      DDOS-PSHACK_FLOOD       1.00      1.00      1.00    234458
+       DDOS-RSTFINFLOOD       1.00      1.00      1.00    231643
+         DDOS-SLOWLORIS       0.60      0.90      0.72      1341
+DDOS-SYNONYMOUSIP_FLOOD       0.46      0.77      0.57    205841
+         DDOS-SYN_FLOOD       0.53      0.38      0.44    232437
+         DDOS-TCP_FLOOD       0.69      0.85      0.76    257488
+         DDOS-UDP_FLOOD       0.72      0.95      0.82    309665
+ DDOS-UDP_FRAGMENTATION       1.00      0.99      0.99     16395
+   DICTIONARYBRUTEFORCE       0.94      0.18      0.31       752
+           DNS_SPOOFING       0.73      0.58      0.64     10269
+         DOS-HTTP_FLOOD       0.85      0.95      0.90      4087
+          DOS-SYN_FLOOD       0.67      0.22      0.33    116115
+          DOS-TCP_FLOOD       0.59      0.36      0.45    152876
+          DOS-UDP_FLOOD       0.84      0.41      0.55    190020
+     MIRAI-GREETH_FLOOD       0.99      0.99      0.99     56728
+      MIRAI-GREIP_FLOOD       1.00      0.99      0.99     42997
+         MIRAI-UDPPLAIN       0.99      1.00      0.99     50991
+       MITM-ARPSPOOFING       0.77      0.71      0.74     17621
+    RECON-HOSTDISCOVERY       0.65      0.65      0.65      7737
+           RECON-OSSCAN       0.47      0.07      0.11      5603
+        RECON-PINGSWEEP       0.00      0.00      0.00       129
+         RECON-PORTSCAN       0.52      0.26      0.35      4710
+           SQLINJECTION       0.00      0.00      0.00       306
+       UPLOADING_ATTACK       0.00      0.00      0.00        74
+      VULNERABILITYSCAN       0.59      0.63      0.61     21350
+                    XSS       0.00      0.00      0.00       223
+
+               accuracy                           0.78   2691281
+              macro avg       0.65      0.57      0.58   2691281
+           weighted avg       0.79      0.78      0.77   2691281
+
+Confusion Matrix:
+[[    0    87     0 ...     0    64     0]
+ [    0 56851     0 ...     0  4659     0]
+ [    0   160    24 ...     0    87     0]
+ ...
+ [    0    34     0 ...     0    28     0]
+ [    0  6117     0 ...     0 13363     0]
+ [    0   101     0 ...     0    69     0]]
